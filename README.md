@@ -44,10 +44,12 @@ uv run streamlit run app.py
 
 Screenshots
 
-/Users/kosta/Desktop/steamlit-project/screenshots/Screenshot 2026-08-23 at 8.12.07 PM.png
+## Screenshots
 
-/Users/kosta/Desktop/steamlit-project/screenshots/Screenshot 2026-08-23 at 8.12.30 PM.png
+![Streamlit Application](./screenshots/app.png)
 
-/Users/kosta/Desktop/steamlit-project/screenshots/Screenshot 2026-08-23 at 8.13.13 PM.png
+![Customer Data](./screenshots/data.png)
 
-/Users/kosta/Desktop/steamlit-project/screenshots/Screenshot 2026-08-23 at 8.13.24 PM.png
+![Customers by Country](./screenshots/country.png)
+
+![Credit Limit Distribution](./screenshots/credit-limit.png)
