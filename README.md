@@ -44,5 +44,10 @@ uv run streamlit run app.py
 
 Screenshots
 
-Screenshots of the running application are included in the
-screenshots folder.
+/Users/kosta/Desktop/steamlit-project/screenshots/Screenshot 2026-08-23 at 8.12.07 PM.png
+
+/Users/kosta/Desktop/steamlit-project/screenshots/Screenshot 2026-08-23 at 8.12.30 PM.png
+
+/Users/kosta/Desktop/steamlit-project/screenshots/Screenshot 2026-08-23 at 8.13.13 PM.png
+
+/Users/kosta/Desktop/steamlit-project/screenshots/Screenshot 2026-08-23 at 8.13.24 PM.png
